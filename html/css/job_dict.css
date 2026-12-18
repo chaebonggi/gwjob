@@ -137,13 +137,19 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSy
 .jd-card-source-badge.is-youth { background-color: #2563eb; color: #ffffff; }
 .jd-card-source-badge.is-bokjiro { background-color: #d97706; color: #ffffff; }
 .jd-card-scrap { position: absolute; top: 1rem; right: 1rem; z-index: 2; width: 3.2rem; height: 3.2rem; background-color: rgba(255, 255, 255, 0.94); }
-.jd-card-cate-badge { position: absolute; bottom: 1rem; left: 1rem; z-index: 2; padding: 0.3rem 0.8rem; border-radius: 0.5rem; background-color: rgba(0, 0, 0, 0.94); color: #e3e3e3; font-size: 1.3rem; font-weight: 700; line-height: 1.3; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12); }
+.jd-card-cate-badge { position: absolute; top: 1rem; left: 1rem; z-index: 2; padding: 0.35rem 0.9rem; border-radius: 0.6rem; background-color: #334155; color: #ffffff; font-size: 1.3rem; font-weight: 700; line-height: 1.3; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.16); }
+.jd-card-cate-badge.is-job { background-color: #2563eb; }
+.jd-card-cate-badge.is-housing { background-color: #0d9488; }
+.jd-card-cate-badge.is-finance { background-color: #d97706; }
+.jd-card-cate-badge.is-welfare { background-color: #e11d48; }
+.jd-card-cate-badge.is-education { background-color: #7c3aed; }
+.jd-card-cate-badge.is-startup { background-color: #059669; }
 .jd-card-body { flex: 1; padding: 1.8rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.4rem; }
-.jd-card-main { display: flex; flex-direction: column; }
-.jd-card-title { font-size: 1.6rem; font-weight: 800; color: #0f172a; line-height: 1.4; margin-bottom: 0.8rem; word-break: keep-all; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; transition: color 0.15s ease; }
+.jd-card-main { flex: 1; display: flex; flex-direction: column; }
+.jd-card-title { font-size: 1.6rem; font-weight: 800; color: #0f172a; line-height: 1.4; min-height: 4.5rem; margin-bottom: 0.8rem; word-break: keep-all; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; transition: color 0.15s ease; }
 .jd-post-card:hover .jd-card-title a { color: #2563eb; }
-.jd-card-desc { font-size: 1.3rem; color: #64748b; line-height: 1.55; margin-bottom: 1.2rem; word-break: keep-all; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.jd-card-meta { font-size: 1.3rem; }
+.jd-card-desc { font-size: 1.3rem; color: #64748b; line-height: 1.55; min-height: 4.1rem; margin-bottom: 1.2rem; word-break: keep-all; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.jd-card-meta { margin-top: auto; font-size: 1.3rem; }
 .jd-card-foot { display: flex; align-items: center; justify-content: space-between; padding-top: 1.2rem; border-top: 1px solid #f1f5f9; }
 .jd-card-stats { display: flex; align-items: center; gap: 1.2rem; }
 .jd-stat-item { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 1.3rem; font-weight: 600; color: #94a3b8; font-variant-numeric: tabular-nums; }
@@ -156,8 +162,8 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSy
 .jd-feed-grid.is-list .jd-post-card:hover { transform: none; }
 .jd-feed-grid.is-list .jd-card-thumb { width: 24rem; border-bottom: none; border-right: 1px solid #f1f5f9; }
 .jd-feed-grid.is-list .jd-card-body { padding: 2rem 2.4rem; }
-.jd-feed-grid.is-list .jd-card-title { font-size: 1.8rem; -webkit-line-clamp: 1; }
-.jd-feed-grid.is-list .jd-card-desc { font-size: 1.4rem; -webkit-line-clamp: 2; }
+.jd-feed-grid.is-list .jd-card-title { font-size: 1.8rem; min-height: 0; -webkit-line-clamp: 1; }
+.jd-feed-grid.is-list .jd-card-desc { font-size: 1.4rem; min-height: 0; -webkit-line-clamp: 2; }
 .jd-empty-box { background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 1.6rem; padding: 6.4rem 2rem; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .jd-empty-icon { width: 5.2rem; height: 5.2rem; border-radius: 1.4rem; background-color: #f1f5f9; color: #94a3b8; display: flex; align-items: center; justify-content: center; margin-bottom: 1.6rem; }
 .jd-empty-icon svg { width: 2.4rem; height: 2.4rem; }
@@ -214,4 +220,16 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSy
 .jd-modal-close-btn:hover { background-color: #f1f5f9; color: #0f172a; }
 @media (max-width: 1024px) { .jd-modal-box { max-width: 94vw; } .jd-modal-title { font-size: 2.4rem; } }
 @media (max-width: 640px) { .jd-modal { padding: 0; } .jd-modal-box { max-width: 100%; max-height: 100vh; height: 100vh; border-radius: 0; } .jd-modal-head { padding: 1.4rem 1.6rem; } .jd-modal-body { padding: 2rem 1.6rem 3.2rem; } .jd-modal-action-row .c-btn-scrap.is-labeled { flex: 1; } .jd-modal-action-row .jd-btn-origin { flex: 1.5; justify-content: center; } .jd-modal-title { font-size: 2rem; margin-bottom: 2rem; } .jd-related-grid { grid-template-columns: 1fr; } .jd-modal-foot { padding: 1.2rem 1.6rem; } }
+
+.jd-modal-editor-body { margin-bottom: 3.6rem; font-size: 1.5rem; line-height: 1.75; color: #334155; word-break: break-word; overflow-x: hidden; }
+.jd-modal-editor-body * { max-width: 100% !important; min-width: 0 !important; box-sizing: border-box !important; }
+.jd-modal-editor-body .se-component-content { padding-left: 0 !important; padding-right: 0 !important; }
+.jd-modal-editor-body .se-section-table, .jd-modal-editor-body .se-table-container, .jd-modal-editor-body .se-table-content { width: 100% !important; overflow-x: hidden !important; }
+.jd-modal-editor-body .se-cell { width: auto !important; height: auto !important; }
+.jd-modal-editor-body .se-ai-tooltip-container { width: 100% !important; }
+.jd-modal-editor-body img { max-width: 100% !important; height: auto !important; display: block; margin: 0 auto 1.6rem; border-radius: 0.8rem; }
+.jd-modal-editor-body table { max-width: 100% !important; border-collapse: collapse; table-layout: fixed; }
+.jd-modal-editor-body iframe, .jd-modal-editor-body video { max-width: 100% !important; height: auto; display: block; margin: 1.6rem auto; }
+.jd-modal-editor-body .se-oglink-thumbnail img { margin: 0 !important; border-radius: 0 !important; }
+.jd-modal-editor-body .se-oglink-info { text-decoration: none !important; }
 /* //modal */
