@@ -221,15 +221,51 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSy
 @media (max-width: 1024px) { .jd-modal-box { max-width: 94vw; } .jd-modal-title { font-size: 2.4rem; } }
 @media (max-width: 640px) { .jd-modal { padding: 0; } .jd-modal-box { max-width: 100%; max-height: 100vh; height: 100vh; border-radius: 0; } .jd-modal-head { padding: 1.4rem 1.6rem; } .jd-modal-body { padding: 2rem 1.6rem 3.2rem; } .jd-modal-action-row .c-btn-scrap.is-labeled { flex: 1; } .jd-modal-action-row .jd-btn-origin { flex: 1.5; justify-content: center; } .jd-modal-title { font-size: 2rem; margin-bottom: 2rem; } .jd-related-grid { grid-template-columns: 1fr; } .jd-modal-foot { padding: 1.2rem 1.6rem; } }
 
-.jd-modal-editor-body { margin-bottom: 3.6rem; font-size: 1.5rem; line-height: 1.75; color: #334155; word-break: break-word; overflow-x: hidden; }
-.jd-modal-editor-body * { max-width: 100% !important; min-width: 0 !important; box-sizing: border-box !important; }
-.jd-modal-editor-body .se-component-content { padding-left: 0 !important; padding-right: 0 !important; }
-.jd-modal-editor-body .se-section-table, .jd-modal-editor-body .se-table-container, .jd-modal-editor-body .se-table-content { width: 100% !important; overflow-x: hidden !important; }
-.jd-modal-editor-body .se-cell { width: auto !important; height: auto !important; }
-.jd-modal-editor-body .se-ai-tooltip-container { width: 100% !important; }
-.jd-modal-editor-body img { max-width: 100% !important; height: auto !important; display: block; margin: 0 auto 1.6rem; border-radius: 0.8rem; }
-.jd-modal-editor-body table { max-width: 100% !important; border-collapse: collapse; table-layout: fixed; }
-.jd-modal-editor-body iframe, .jd-modal-editor-body video { max-width: 100% !important; height: auto; display: block; margin: 1.6rem auto; }
-.jd-modal-editor-body .se-oglink-thumbnail img { margin: 0 !important; border-radius: 0 !important; }
-.jd-modal-editor-body .se-oglink-info { text-decoration: none !important; }
 /* //modal */
+
+/* 블로그 에디터 */
+.jd-modal-editor-body { margin-bottom: 3.6rem; font-size: 1.5rem; line-height: 1.75; color: #334155; word-break: break-word; overflow-x: hidden; }
+.jd-modal-editor-body * { min-width: 0 !important; box-sizing: border-box !important; }
+.jd-modal-editor-body .se-component { margin: 2.4rem 0 !important; max-width: 100% !important; }
+.jd-modal-editor-body .se-component-content { padding-left: 0 !important; padding-right: 0 !important; margin: 0 auto !important; max-width: 100% !important; }
+.jd-modal-editor-body .se-section-align-center { margin-left: auto !important; margin-right: auto !important; text-align: center !important; }
+.jd-modal-editor-body .se-section-align-center p, .jd-modal-editor-body .se-section-align-center .se-caption { text-align: center !important; }
+.jd-modal-editor-body .se-text-paragraph { margin: 0 !important; line-height: 1.75 !important; }
+.jd-modal-editor-body .se-text-paragraph-align-center { text-align: center !important; }
+.jd-modal-editor-body .se-text-paragraph-align-justify { text-align: justify !important; }
+.jd-modal-editor-body .se-fs-fs15 { font-size: 1.5rem !important; }
+.jd-modal-editor-body .se-fs-fs16 { font-size: 1.6rem !important; }
+.jd-modal-editor-body .se-fs-fs19 { font-size: 1.9rem !important; }
+.jd-modal-editor-body .se-caption { margin-top: 0.8rem !important; font-size: 1.3rem !important; color: #64748b !important; text-align: center !important; }
+.jd-modal-editor-body img { max-width: 100% !important; height: auto !important; display: block; margin: 0 auto 1.2rem; border-radius: 0.8rem; }
+.jd-modal-editor-body .se-section-image { margin: 2rem auto !important; width: 100%; max-width: 100%; }
+.jd-modal-editor-body .se-section-image img { width: auto !important; max-width: 100% !important; height: auto !important; display: block; margin: 0 auto 1.2rem; border-radius: 0.8rem; }
+.jd-modal-editor-body .se-section-imageStrip, .jd-modal-editor-body .se-imageStrip-container { width: 100% !important; max-width: 100% !important; }
+.jd-modal-editor-body .se-imageStrip-container { display: flex !important; gap: 0.6rem !important; }
+.jd-modal-editor-body .se-imageStrip-container > * { flex: 1 1 0 !important; min-width: 0 !important; width: auto !important; }
+.jd-modal-editor-body .se-imageStrip-container img { width: 100% !important; height: auto !important; margin: 0 !important; border-radius: 0.4rem; }
+.jd-modal-editor-body .se-section-table, .jd-modal-editor-body .se-table-container, .jd-modal-editor-body .se-table-content { width: 100% !important; max-width: 100% !important; overflow-x: hidden !important; }
+.jd-modal-editor-body table { width: 100% !important; max-width: 100% !important; border-collapse: collapse; table-layout: fixed; margin: 1.6rem auto !important; }
+.jd-modal-editor-body .se-cell { width: auto !important; height: auto !important; border: 1px solid #cbd5e1 !important; padding: 1rem 1.2rem !important; vertical-align: middle !important; }
+.jd-modal-editor-body .se-l-quotation_line .se-quotation-container { position: relative !important; border-left: 0.4rem solid #0f172a !important; padding: 0.4rem 0 0.4rem 1.6rem !important; margin: 2.4rem 0 !important; background-color: transparent !important; text-align: left !important; }
+.jd-modal-editor-body .se-l-quotation_postit .se-quotation-container { position: relative !important; border: 1px solid #cbd5e1 !important; border-radius: 0 !important; background-color: #ffffff !important; padding: 3.2rem 2.4rem !important; margin: 2.4rem auto !important; max-width: 56rem !important; text-align: center !important; }
+.jd-modal-editor-body .se-l-quotation_postit .se-quotation-container::after { content: '' !important; position: absolute !important; right: -1px !important; bottom: -1px !important; width: 2.2rem !important; height: 2.2rem !important; background: linear-gradient(135deg, #e2e8f0 50%, #ffffff 50%) !important; border-top: 1px solid #cbd5e1 !important; border-left: 1px solid #cbd5e1 !important; }
+.jd-modal-editor-body .se-l-quotation_postit .se-quote p { margin: 0 0 0.4rem !important; line-height: 1.6 !important; text-align: center !important; }
+.jd-modal-editor-body .se-l-quotation_postit .se-cite { margin-top: 1.6rem !important; font-size: 1.3rem !important; color: #64748b !important; text-align: center !important; }
+.jd-modal-editor-body .se-l-quotation_underline .se-quotation-container { border: none !important; border-bottom: 1px solid #94a3b8 !important; border-radius: 0 !important; background-color: transparent !important; max-width: 100% !important; padding: 2.4rem 0 1.6rem !important; }
+.jd-modal-editor-body .se-section-oglink { width: 100% !important; max-width: 48rem !important; margin: 2rem auto !important; }
+.jd-modal-editor-body .se-module-oglink { display: block !important; width: 100% !important; border: 1px solid #e2e8f0 !important; border-radius: 0.8rem !important; overflow: hidden !important; background-color: #ffffff !important; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important; }
+.jd-modal-editor-body .se-oglink-thumbnail { display: block !important; width: 100% !important; }
+.jd-modal-editor-body .se-oglink-thumbnail img { width: 100% !important; height: auto !important; margin: 0 !important; border-radius: 0 !important; display: block !important; }
+.jd-modal-editor-body .se-oglink-info { display: block !important; padding: 1.4rem 1.8rem !important; text-decoration: none !important; text-align: left !important; }
+.jd-modal-editor-body .se-oglink-title { display: block !important; font-size: 1.5rem !important; font-weight: 700 !important; color: #0f172a !important; line-height: 1.4 !important; margin-bottom: 0.4rem !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+.jd-modal-editor-body .se-oglink-summary { font-size: 1.3rem !important; color: #64748b !important; line-height: 1.5 !important; margin: 0 0 0.6rem !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+.jd-modal-editor-body .se-oglink-url { font-size: 1.3rem !important; color: #2563eb !important; margin: 0 !important; text-decoration: none !important; }
+.jd-modal-editor-body .se-section-oglink.se-l-image .se-module-oglink { display: flex !important; align-items: stretch !important; }
+.jd-modal-editor-body .se-section-oglink.se-l-image .se-oglink-thumbnail { width: 12rem !important; flex-shrink: 0 !important; }
+.jd-modal-editor-body .se-section-oglink.se-l-image .se-oglink-thumbnail img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
+.jd-modal-editor-body .se-section-oglink.se-l-image .se-oglink-info { flex: 1 !important; min-width: 0 !important; display: flex !important; flex-direction: column !important; justify-content: center !important; }
+.jd-modal-editor-body .se-hr { border: none !important; border-top: 1px solid #e2e8f0 !important; margin: 2.8rem auto !important; width: 100% !important; }
+.jd-modal-editor-body .se-ai-tooltip-container { width: 100% !important; }
+.jd-modal-editor-body iframe, .jd-modal-editor-body video { max-width: 100% !important; height: auto; display: block; margin: 1.6rem auto; }
+/* //블로그 에디터 */
